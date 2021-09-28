@@ -1,6 +1,6 @@
 ## Origins
 
-This library was the result of a "code bounty":https://rubytalk.org/t/bounty-pure-ruby-zlib-gzipwriter/50730 that I (Daniel Berger) funded.
+This library was the result of a [code bounty](https://rubytalk.org/t/bounty-pure-ruby-zlib-gzipwriter/50730) that I (Daniel Berger) funded.
 
 ## Motivation
 
