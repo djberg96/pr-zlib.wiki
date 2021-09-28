@@ -1,3 +1,5 @@
-Welcome to the pr-zlib wiki!
+This library was the result of a small code bounty that I (Daniel Berger) funded:
+
+https://rubytalk.org/t/bounty-pure-ruby-zlib-gzipwriter/50730
 
 [[Profiling]]
